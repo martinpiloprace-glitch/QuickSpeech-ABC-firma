@@ -1,26 +1,26 @@
-# QuickSpeech ABC  
-Interaktivní webová aplikace pro učení amerického slangu podle tematických kategorií.  
-Aplikace je navržena tak, aby byla jednoduchá, rychlá a dostupná i jako PWA.
+# 🗣️ QuickSpeech ABC – Martin Pilo
 
----
+Interaktivní webová aplikace a PWA pro učení amerického slangu podle tematických kategorií, vytvořená od základu.
 
-## 🚀 Funkce aplikace
-- Přehledné rozbalovací menu s desítkami témat.
-- Dynamické načítání obsahu pomocí `<iframe>`.
-- Moderní gradientový design.
-- Podpora PWA (service worker + manifest.json).
-- Offline režim pro základní strukturu aplikace.
-- Každé téma má vlastní HTML stránku s frázemi.
+## 🚀 Live Demo
 
----
+* **Aplikace:** [martinpiloprace-glitch.github.io/QuickSpeech-ABC-firma/](https://martinpiloprace-glitch.github.io/QuickSpeech-ABC-firma/)
+* **Životopis:** [martinpiloprace-glitch.github.io/CV-pro-firmu/](https://martinpiloprace-glitch.github.io/CV-pro-firmu/)
 
-## 🧩 Použité technologie
-- **HTML5** – struktura a UI aplikace  
-- **CSS3** – gradienty, layout, responzivita  
-- **JavaScript** – logika přepínání témat  
-- **PWA** – manifest + service worker  
-- **Open Graph** – metadata pro sdílení
+## ✨ Vlastnosti
 
----
+* Tematické sekce a přehledné rozhraní
+* Hlasové čtení frází (Web Speech API / TTS)
+* Podpora PWA a offline cache přes Service Worker
+* Čisté HTML, CSS a JavaScript bez externích závislostí
 
-## 📁 Struktura projektu
+## 🛠️ Technologie
+
+* HTML5
+* CSS3
+* JavaScript (Service Worker, SpeechSynthesis)
+* GitHub Pages
+
+## 📜 Licence
+
+GNU GPLv3 (viz soubor `LICENSE`).
